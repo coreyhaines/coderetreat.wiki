@@ -12,6 +12,10 @@ the Netherlands
 
 * [[Rotterdam]]
 
+Spain
+
+* [[Madrid]]
+
 Sweden
 
 * [[Umeå]]
