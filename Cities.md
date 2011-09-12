@@ -8,4 +8,4 @@ Australia
 
 United States
 
-* [[Hawai]]
+* [[Hawaii]]
