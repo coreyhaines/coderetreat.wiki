@@ -8,6 +8,10 @@ Australia
 * [[Melbourne]]
 * [[Sydney]]
 
+France
+
+* [[Paris]]
+
 the Netherlands
 
 * [[Rotterdam]]
