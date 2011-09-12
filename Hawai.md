@@ -1,1 +1,0 @@
-(coreyhaines) this is where I plan to facilitate the last event of the day
