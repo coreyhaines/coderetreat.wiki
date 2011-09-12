@@ -4,6 +4,8 @@ If you would like to host a city, please create a page for the city and put your
 
 Australia
 
+* [[Brisbane]]
+* [[Melbourne]]
 * [[Sydney]]
 
 United Kingdom
