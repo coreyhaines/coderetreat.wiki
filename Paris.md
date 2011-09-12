@@ -3,7 +3,7 @@ __Contacts__:
 
 __Location__:  
   Xebia  
-  156 Boulevard Haussmann
+  156 Boulevard Haussmann  
   75008 Paris  
   http://blog.xebia.fr  
 
