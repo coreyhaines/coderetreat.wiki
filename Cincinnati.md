@@ -8,4 +8,4 @@ __Location__:
   Cincinnati, OH 45242  
   http://www.pinnsg.com/
 
-Breakfast and lunch provided by Pinnacle Solutions Group, Inc.
+Breakfast and lunch provided by Pinnacle
