@@ -1,0 +1,1 @@
+(corey) This is where I plan to facilitate the first event of the day, coinciding with other Australian events in [[Brisbane]] and [[Melbourne]].
