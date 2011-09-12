@@ -1,6 +1,6 @@
 __Contacts__:  
   Mark Haskamp, mrhask@gmail.com  
-  Ryan Cromwell
+  Ryan Cromwell, ryan@echelontouch.com
 
 __Location__:  
   Pinnacle Solutions Group, Inc.  
