@@ -8,6 +8,10 @@ Australia
 * [[Melbourne]]
 * [[Sydney]]
 
+Sweden
+
+* [[Umeå]]
+
 United Kingdom
 
 * [[Bristol]]
