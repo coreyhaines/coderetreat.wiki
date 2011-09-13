@@ -4,6 +4,7 @@ If you would like to host a city, please create a page for the city and put your
 Wonderful [map with all the cities](http://maps.google.com/maps/ms?msid=218132861813767577575.0004acc31f1791487e030&msa=0&ll=22.268764,-94.21875&spn=166.755216,73.125).
 
 Australia
+
 * [[Canberra]]
 * [[Brisbane]]
 * [[Melbourne]]
