@@ -29,6 +29,7 @@ Sweden
 United Kingdom
 
 * [[Bristol]]
+* [[Glasgow]]
 
 United States
 
