@@ -14,6 +14,10 @@ France
 
 * [[Paris]]
 
+Germany
+
+* [[Frankfurt]]
+
 the Netherlands
 
 * [[Rotterdam]]
