@@ -16,6 +16,7 @@ France
 
 Germany
 
+* [[Berlin]]
 * [[Frankfurt]]
 
 the Netherlands
