@@ -10,6 +10,10 @@ Australia
 * [[Melbourne]]
 * [[Sydney]]
 
+Czech Republic
+
+* [[Prague]]
+
 France
 
 * [[Paris]]
