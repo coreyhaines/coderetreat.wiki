@@ -39,5 +39,6 @@ United Kingdom
 United States
 
 * [[Cincinnati]]
+* [[Cleveland]]
 * [[Hawaii]]
 * [[Pittsburgh]]
