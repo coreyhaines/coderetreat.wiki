@@ -23,6 +23,10 @@ Germany
 * [[Berlin]]
 * [[Frankfurt]]
 
+Ireland
+
+* [[Dublin]]
+
 the Netherlands
 
 * [[Rotterdam]]
