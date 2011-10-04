@@ -22,6 +22,7 @@ Germany
 
 * [[Berlin]]
 * [[Frankfurt]]
+* [[Hamburg]]
 
 Ireland
 
