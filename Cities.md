@@ -32,6 +32,10 @@ the Netherlands
 
 * [[Rotterdam]]
 
+Poland
+
+* [[Krakow]]
+
 Spain
 
 * [[Madrid]]
