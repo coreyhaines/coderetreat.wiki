@@ -21,6 +21,7 @@ France
 Germany
 
 * [[Berlin]]
+* [[Bielefeld]]
 * [[Frankfurt]]
 * [[Hamburg]]
 
