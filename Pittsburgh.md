@@ -9,10 +9,10 @@ __Location__:
 
 __Sites__:
 
-Eventbrite:
-  http://globalcoderetreat2011pittsburgh.eventbrite.com/
-Ning:
-  http://coderetreat.ning.com/events/global-day-of-coderetreat-pittsburgh-usa
+* Eventbrite
+  * http://globalcoderetreat2011pittsburgh.eventbrite.com/
+* Ning
+  * http://coderetreat.ning.com/events/global-day-of-coderetreat-pittsburgh-usa
 
 
 
