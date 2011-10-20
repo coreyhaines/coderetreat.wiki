@@ -53,6 +53,7 @@ United States
 
 * [[Cincinnati]]
 * [[Cleveland]]
+* [[Knoxville]]
 * [[Hawaii]]
 * [[Pittsburgh]]
 * [[San Francisco]]
