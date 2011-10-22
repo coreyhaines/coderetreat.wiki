@@ -5,7 +5,7 @@ Cristina Chow, crisachow14@gmail.com
 Details:
 
 Engine Yard
-500 Third Street, Suite 510
+500 Third Street, Suite 510 <br/>
 San Francisco, CA 94107-1807
 
 Ning site:
