@@ -47,6 +47,7 @@ Sweden
 
 United Kingdom
 
+* [[Bristol]]
 * [[Glasgow]]
 * [[London]]
 * [[Sheffield]]
