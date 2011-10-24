@@ -48,6 +48,8 @@ Sweden
 United Kingdom
 
 * [[Glasgow]]
+* [[London]]
+* [[Sheffield]]
 
 United States
 
