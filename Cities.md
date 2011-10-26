@@ -24,6 +24,7 @@ Germany
 * [[Bielefeld]]
 * [[Frankfurt]]
 * [[Hamburg]]
+* [[Munich]]
 
 Ireland
 
