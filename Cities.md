@@ -11,7 +11,8 @@ Australia
 * [[Sydney]]
 
 Austria
- * [[Austria]]
+
+ * [[Vienna]]
 
 Czech Republic
 
