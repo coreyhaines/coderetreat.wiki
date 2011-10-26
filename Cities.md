@@ -51,6 +51,7 @@ Spain
 * [[Madrid]]
 
 Sweden
+
 * [[Stockholm]]
 * [[Umeå]]
 
