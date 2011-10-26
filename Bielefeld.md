@@ -6,4 +6,6 @@ technologiezentrum bielefeld
 meisenstr. 96  
 33607 bielefeld  
 
-more info soon...
+__[Preregistration is open](http://bit.ly/oKrOpM)__
+
+__Twitter__:@CodeRetreatBI
