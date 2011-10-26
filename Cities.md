@@ -42,6 +42,10 @@ Poland
 
 * [[Krakow]]
 
+Romania
+
+* [[Timisoara]]
+
 Spain
 
 * [[Madrid]]
