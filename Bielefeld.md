@@ -8,4 +8,5 @@ meisenstr. 96
 
 __[Preregistration is open](http://bit.ly/oKrOpM)__
 
-__Twitter__:@CodeRetreatBI
+__Twitter__:
+@CodeRetreatBI
