@@ -26,6 +26,7 @@ Germany
 
 * [[Berlin]]
 * [[Bielefeld]]
+* [[Cologne]]
 * [[Frankfurt]]
 * [[Hamburg]]
 * [[Munich]]
