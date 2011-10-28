@@ -1,12 +1,49 @@
-Mailing List: https://groups.google.com/forum/#!forum/global-day-of-codetreat-colognebonn
+**Contact:** Kurt Häusler (kurt.haeusler@gmail.com)
 
-Reg Links:
+**Skype:** kurt.haeusler
 
-http://plancast.com/p/7vkx/global-day-coderetreat-colognebonn
 
-http://coderetreat.ning.com/events/global-day-of-coderetreat-in-cologne-bonn
+**Location:**
 
-http://lanyrd.com/2011/global-day-of-coderetreat-colognebonn/
+Cowoco
 
-https://www.xing.com/events/global-day-coderetreat-cologne-bonn-821294
+Gasmotorenfabrik, 3. Etage
+
+Deutz-Mülheimerstraße 129
+
+51063 Köln
+
+
+**(Pre-)Registration:**
+
+Plancast: http://plancast.com/p/7vkx/global-day-coderetreat-colognebonn
+
+Lanyrd: http://lanyrd.com/2011/global-day-of-coderetreat-colognebonn/
+
+Xing: https://www.xing.com/events/global-day-coderetreat-cologne-bonn-821294
+
+
+**Mailing List (IMPORTANT: Please register to stay up to date!):** https://groups.google.com/forum/#!forum/global-day-of-codetreat-colognebonn
+
+**Twitter:** [@CodeRetreatCGN](http://twitter.com/#!/CodeRetreatCGN)
+
+**Cost:** Nothing. The event should be funded by sponsors. Please bring a laptop though.
+
+
+**Sponsors**
+
+We still need sponsors. If you are interested in sponsoring, please get in touch. Sponsoring will cover the catering, and anything left over will go to cowoco.
+
+
+**Other Links:**
+
+Ning: http://coderetreat.ning.com/events/global-day-of-coderetreat-in-cologne-bonn
+
+Facebook: https://www.facebook.com/event.php?eid=285031281517375
+
+LinkedIn: http://events.linkedin.com/Global-Day-Coderetreat-Cologne-Bonn/pub/838939
+
+
+
+
 
