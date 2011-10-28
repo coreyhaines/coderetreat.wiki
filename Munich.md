@@ -9,6 +9,8 @@ Petuelring 116
 Munich
 Germany
 
-http://coderetreat.ning.com/events/global-day-of-coderetreat-in-munich-germany
+# more
+Website: http://coderetreat-munich.de/
 
-...more info follows...
+Ning: http://coderetreat.ning.com/events/global-day-of-coderetreat-in-munich-germany
+
