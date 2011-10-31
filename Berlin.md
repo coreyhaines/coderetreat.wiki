@@ -1,7 +1,7 @@
-**Contact** gdziemidowicz@gmail.com
+**Contact** Greg gdziemidowicz@gmail.com
 
 **Group for Berlin's organizers** https://groups.google.com/forum/?hl=en#!forum/globaldayofcoderetreatberlin
 
 **Registration** http://globaldayofcoderetreatberlin.eventbrite.com/
 
-More info soon.
+**Website** http://coderetreat-berlin.de/
