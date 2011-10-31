@@ -1,5 +1,5 @@
-Contact andreas.havenstein@it-agile.de
+Contact andreas.havenstein@it-agile.de, manuel.kueblboeck@it-agile.de
 
-Registration http://coderetreat.ning.com/events/global-day-of-code-retreat-in-hamburg
+Registration https://www.xing.com/events/global-day-of-code-retreat-hamburg-818053
 
-More info soon.
+See Xing and follow @CodeRetreatHH for more info.
