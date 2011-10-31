@@ -8,6 +8,7 @@ Australia
 * [[Canberra]]
 * [[Brisbane]]
 * [[Melbourne]]
+* [[Perth]]
 * [[Sydney]]
 
 Austria
