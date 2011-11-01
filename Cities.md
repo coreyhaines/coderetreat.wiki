@@ -57,6 +57,10 @@ Sweden
 * [[Stockholm]]
 * [[Umeå]]
 
+Thailand
+
+* [[Koh Something (TBA)]], On the Road
+
 United Kingdom
 
 * [[Bristol]]
