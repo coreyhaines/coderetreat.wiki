@@ -1,5 +1,15 @@
-## Where
+## What's a code retreat?
+* One day.
+* Pair programming.
+* Test-driven.
+* Simple design.
 
+We pair for several 45 minute sessions where we try to write the best code we can.
+No rush, no compromise. We eat lunch, drink beer, and talk about code.
+
+Read about Code Retreat here: http://coderetreat.ning.com/profiles/blogs/how-a-coderetreat-works
+
+## Where
 On the LeanDog boat! (1151 North Marginal Road, Cleveland)
 
 Next to the Rock & Roll Hall of Fame and Browns Stadium
