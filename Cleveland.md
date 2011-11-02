@@ -1,15 +1,15 @@
-# Where
+## Where
 
 On the LeanDog boat! (1151 North Marginal Road, Cleveland)
 
 Next to the Rock & Roll Hall of Fame and Browns Stadium
 The sign on the boat says "Hornblowers"
 
-# Facilitators
+## Facilitators
 Joel Helbling
 Dan Wiebe
 
-# Contacts
+## Contacts
 Angela Harms
 @angelaharms
 541-337-8088
