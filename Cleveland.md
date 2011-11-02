@@ -20,8 +20,7 @@ Next to the Rock & Roll Hall of Fame and Browns Stadium
 The sign on the boat says "Hornblowers"
 
 ## Facilitators
-Joel Helbling
-Dan Wiebe
+Joel Helbling & Dan Wiebe
 
 ## Contacts
 Angela Harms
