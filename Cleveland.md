@@ -17,6 +17,6 @@ Angela Harms
 Zach Spencer
 @zspencer
 
-# When
+## When
 Saturday, December 3, 2011 (of course!)
 8:30 am
