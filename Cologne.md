@@ -33,7 +33,9 @@ Xing: https://www.xing.com/events/global-day-coderetreat-cologne-bonn-821294
 
 **Sponsors**
 
-We still need sponsors. If you are interested in sponsoring, please get in touch. Sponsoring will cover the catering, and anything left over will go to cowoco.
+* [Coworkingspace Gasmotorenfabrik](http://www.coworkingcologne.de/tag/gasmotorenfabrik)
+
+We still need more sponsors. If you are interested in sponsoring, please get in touch. Sponsoring will cover the catering, and anything left over will go to cowoco.
 
 
 **Other Links:**
