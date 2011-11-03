@@ -4,7 +4,7 @@ David Adsit, david.adsit@gmail.com
 
 Details:
 
-**Neumont University**<br/>
+Neumont University<br/>
 10701 S. RiverFront Parkway<br/>
 Suite 300<br/>
 South Jordan, Utah 84095
