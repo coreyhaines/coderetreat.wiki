@@ -5,9 +5,7 @@
 
 **Location:**
 
-Cowoco
-
-Gasmotorenfabrik, 3. Etage
+[Coworkingspace Gasmotorenfabrik](http://www.coworkingcologne.de/tag/gasmotorenfabrik) (Cowoco), 3. Etage
 
 Deutz-Mülheimerstraße 129
 
