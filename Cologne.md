@@ -26,7 +26,7 @@ Xing: https://www.xing.com/events/global-day-coderetreat-cologne-bonn-821294
 
 **Mailing List (IMPORTANT: Please register to stay up to date!):** https://groups.google.com/forum/#!forum/global-day-of-codetreat-colognebonn
 
-**Twitter:** [@CodeRetreatCGN](http://twitter.com/#!/CodeRetreatCGN)
+**Twitter:** [@CodeRetreatCGN](http://twitter.com/#!/CodeRetreatCGN) (Hashtag: #gdcr11)
 
 **Cost:** Nothing. The event should be funded by sponsors. Please bring a laptop though.
 
