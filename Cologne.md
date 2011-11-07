@@ -42,6 +42,10 @@ Xing: https://www.xing.com/events/global-day-coderetreat-cologne-bonn-821294
 We still need more sponsors. If you are interested in sponsoring, please get in touch. Sponsoring will cover the catering, and anything left over will go to cowoco.
 
 
+** Other Info **
+
+Global Sponsors will be providing other give aways for all participants, and prizes for participants in each city! E.G. Everyone gets $15 off the first month of codeschool, thanks to Gregg Pollack.
+
 **Other Links:**
 
 Ning: http://coderetreat.ning.com/events/global-day-of-coderetreat-in-cologne-bonn
