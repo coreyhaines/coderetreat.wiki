@@ -44,7 +44,11 @@ We still need more sponsors. If you are interested in sponsoring, please get in 
 
 **Other Info:**
 
-Global Sponsors will be providing other give aways for all participants, and prizes for participants in each city! E.G. Everyone gets $15 off the first month of codeschool, thanks to Gregg Pollack.
+Global Sponsors will be providing other give aways for all participants, and prizes for participants in each city!
+
+* Everyone gets $15 off the first month of codeschool, thanks to Gregg Pollack.
+* Every city gets a Pragmatic Publishers book voucher to give away in a draw.
+* Every city also gets a Jetbrains software license to give away in a draw.
 
 **Other Links:**
 
