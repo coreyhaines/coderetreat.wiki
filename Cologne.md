@@ -34,6 +34,7 @@ Xing: https://www.xing.com/events/global-day-coderetreat-cologne-bonn-821294
 **Sponsors**
 
 * [Coworkingspace Gasmotorenfabrik](http://www.coworkingcologne.de/tag/gasmotorenfabrik)
+* [codecentric AG](http://www.codecentric.de/)
 
 We still need more sponsors. If you are interested in sponsoring, please get in touch. Sponsoring will cover the catering, and anything left over will go to cowoco.
 
