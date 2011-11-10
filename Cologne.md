@@ -40,7 +40,7 @@ Xing: https://www.xing.com/events/global-day-coderetreat-cologne-bonn-821294
 * [Viaboxx GmbH](http://www.viaboxx.de/)
 * [Opitz Consulting](http://www.opitz-consulting.com/)
 
-We still need more sponsors. If you are interested in sponsoring, please get in touch. Sponsoring will cover the catering, and anything left over will go to cowoco.
+If you are interested in sponsoring, please get in touch. Sponsoring will cover the catering and the premises.
 
 
 **Other Info:**
