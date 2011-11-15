@@ -15,7 +15,7 @@ Deutz-Mülheimerstraße 129
 **When:** Saturday 2011-12-3 8:30-18:00
 
 
-**Registration:**
+**Registration:** (If you don't want to set up an account on the following services, you can email me to register.)
 
 Plancast: http://plancast.com/p/7vkx/global-day-coderetreat-colognebonn
 
