@@ -4,10 +4,9 @@
 
 ## Venue
 
-    ThoughtWorks Brisbane
-    127 Creek Street
-    Brisbane, QLD, 4000
-    Australia
+    All Saints Convention Centre
+    330 Ann Street
+    Brisbane QLD 4000
 
 ## Registration
 
