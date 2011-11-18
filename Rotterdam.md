@@ -1,4 +1,4 @@
-The Global Day of Coderetreat in Rotterdam, the Netherlands, is organized by the Dutch software engineering community Devnology. You can subscribe to the event on the website of Devnology: http://devnology.nl/ - not open yet.
+The Global Day of Coderetreat in Rotterdam, the Netherlands, is organized by the Dutch software engineering community Devnology. You can subscribe to the event on the website of Devnology: http://devnology.nl/.
 
 __Contact__  
 Arne Timmerman, arne@devnology.nl  
