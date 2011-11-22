@@ -50,6 +50,7 @@ Global Sponsors will be providing other give aways for all participants, and pri
 * Everyone gets $15 off the first month of codeschool, thanks to Gregg Pollack.
 * Every city gets a Pragmatic Publishers book voucher to give away in a draw.
 * Every city also gets a Jetbrains software license to give away in a draw.
+* Every attendee gets a DNSimple 3 month silver subscription.
 
 **Other Links:**
 
