@@ -11,6 +11,5 @@ Registration at [Agile-Perth](http://www.meetup.com/Agile-Perth/events/38194822/
 * Mobile: 0417 096 348
 * Email:  marc.galbraith@thoughtworks.com
 
-### Ian Sutton
+### Ian 
 * Mobile: 0450 449 004
-* Email: ian.sutton@thoughtworks.com
